@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - map.qmd
+    - birds_final_project.ipynb
+  resources:
+    - copy_final_project.html
+
+website:
+  title: "Bird Diversity in NYC"
+  description: "How trees and green infrastructure affect bird diversity in NYC."
+  page-footer:
+    center: |
+      Data sources: eBird, NYC Department of Environmental Protection,
+      NYC 2015 Street Tree Census, and National Neighborhood Data Archive.
+      Project by Maggie.
+  navbar:
+    background: "#173F35"
+    foreground: "#FFFFFF"
+    left:
+      - text: '<i class="bi bi-house-fill"></i> Home'
+        href: index.qmd
+      - text: '<i class="bi bi-map-fill"></i> Map'
+        href: map.qmd
+      - text: '<i class="bi bi-journal-richtext"></i> Notebook'
+        href: birds_final_project.html
+    right:
+      - text: '<i class="bi bi-github"></i>'
+        href: "https://github.com/YOUR-USERNAME/birds_maggie"
+        aria-label: "GitHub repository"
+  search: true
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.scss
+    toc: true
+    smooth-scroll: true
+    anchor-sections: true
+
+execute:
+  enabled: false

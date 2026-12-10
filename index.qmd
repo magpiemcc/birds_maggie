@@ -1,0 +1,53 @@
+---
+title: "Bird Diversity in NYC"
+subtitle: "How trees and green infrastructure affect bird diversity in NYC"
+author: "Maggie"
+---
+
+::: {.hero-banner}
+# Bird Diversity in NYC
+
+How trees and green infrastructure affect bird diversity in NYC.
+
+[Explore the interactive map](map.qmd){.btn .btn-primary}
+[Read the analysis](birds_final_project.html){.btn .btn-outline-primary}
+:::
+
+## About this project
+
+New York City's trees, parks, and green infrastructure provide important habitat in an urban environment. This project explores how these green spaces relate to bird diversity across the five boroughs.
+
+The analysis uses bird observations from **eBird** alongside information about street trees, green infrastructure, and parks.
+
+## Explore the project
+
+::: {.feature-grid}
+::: {.feature-card}
+### <i class="bi bi-map-fill"></i> Interactive map
+
+Explore the geographic patterns in the bird data and view the saved interactive Folium map.
+
+[Open the map](map.qmd)
+:::
+
+::: {.feature-card}
+### <i class="bi bi-bar-chart-line-fill"></i> Data analysis
+
+Read the notebook for the analysis, visualizations, methods, and results.
+
+[Open the notebook](birds_final_project.html)
+:::
+:::
+
+## Data sources
+
+| Dataset | Source |
+|---|---|
+| Bird observations | [eBird](https://ebird.org/) |
+| Street trees | NYC 2015 Street Tree Census |
+| Green infrastructure | NYC Department of Environmental Protection |
+| Parks and neighborhood context | National Neighborhood Data Archive |
+
+## About the author
+
+This project was created by **Maggie**.

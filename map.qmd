@@ -1,0 +1,14 @@
+---
+title: "Interactive Map"
+---
+
+Explore the interactive Folium map below. You can zoom, pan, and select map features.
+
+<iframe
+  src="copy_final_project.html"
+  title="Interactive map of bird diversity in NYC"
+  class="folium-map"
+  loading="lazy">
+</iframe>
+
+[Open the map in a separate browser tab](copy_final_project.html){target="_blank"}
